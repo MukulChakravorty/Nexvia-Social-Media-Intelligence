@@ -52,6 +52,17 @@ The current implementation includes YouTube comment analytics, multilingual sent
 - Index social media records for efficient search.
 - Build interactive dashboards for data exploration.
 
+
+
+## 🚀 Live Demo
+
+## 🚀 Live Demo
+
+[Launch Social Media Intelligence Platform](https://nexvia-social-media-intelligence-cxwujyc8py4frwrstcaabn.streamlit.app/)
+
+Explore the live interactive dashboard for social media sentiment analysis, topic modeling, network analytics, and misinformation insights.
+
+
 ## 🚀 Key Features
 
 | Module | Description | Technology |
