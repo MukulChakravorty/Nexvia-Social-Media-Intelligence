@@ -56,9 +56,7 @@ The current implementation includes YouTube comment analytics, multilingual sent
 
 ## 🚀 Live Demo
 
-## 🚀 Live Demo
-
-[Launch Social Media Intelligence Platform](https://nexvia-social-media-intelligence-cxwujyc8py4frwrstcaabn.streamlit.app/)
+[Launch Social Media Intelligence Platform](https://nexvia-social-media-intelligence-cxwujyc8py4rfwrstcaabn.streamlit.app/)
 
 Explore the live interactive dashboard for social media sentiment analysis, topic modeling, network analytics, and misinformation insights.
 
